@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+     <link rel="stylesheet" href="./style.css">   
+    <title>Dev Club convert Money</title>
+</head>
+
+<body>
+<div class="container">
+ <!-- <img src="./assets/logo.gif" alt="Logo Convert Money" class="logo">--> 
+
+
+
+    <main class="main">
+  
+        <label>
+            Converter <b>de</b>
+            <select name="currency" id="currency">
+                <option value="RS">R$ Real Brasileiro</option>
+                      
+            </select> 
+        </labe>
+
+
+        <labe>
+            Converter <b>para</b>
+            <select class="currency-select">
+                <optgroup label="Moedas">
+                    <option value="USD">US$ Dólar Americano</option>
+                    <option value="EUR">€ Euro</option>
+                    <option value="GBP">£ Libra Esterlina</option>
+                    <option value="BTC">₿ Bitcoin</option>
+              </optgroup>    
+            </select>  
+        </labe>
+
+
+         <labe>
+            Valor
+            <input type="number" name="value" class="input-currency" placeholder="Digite o valor">
+           
+        </labe>
+
+        <button class="convert-button" >Converter</button>
+
+        <section>
+           
+            <div class="result-value">
+               <img src="./assets/real.png" alt="logo moeda a converter" class="logo_real">
+                <p class="currency-name">Real</p>
+                <p class="currency-value-real">R$ 0,00</p>
+            </div>
+
+            <img src="./assets/Vector.png" alt="seta" class="arrow">
+
+             <div class="result-value">
+               <img src="./assets/estados-unidos.png" alt="logo moeda a convertertida" id="logo_to_convert" class="logo-convert">
+                <p id="name-tocovert" class="currency-name-toconvert">Dólar americano</p>
+                <p class="currency-value-convertido">US$ 0,00</p>
+            </div>
+
+        </section>
+
+    </main>
+    </div>  
+</body>
+
+<script src="./script.js"></script>
+
+</html>
